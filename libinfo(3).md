@@ -4,7 +4,7 @@
      <b>libinfo.a</b> — library routines for key-value-notify service
 
 <b>SYNOPSIS</b>
-     <b>#include</b> <b><lt;libinfo.h>gt;</b>
+     <b>#include</b> <b>&lt;libinfo.h&gt;</b>
 
    <b>SIMPLE</b> <b>USE</b>
      <i>char</i> <i>*</i>

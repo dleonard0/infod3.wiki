@@ -1,4 +1,4 @@
-pre>LIBINFO(3)               BSD Library Functions Manual               LIBINFO(3)
+<pre>LIBINFO(3)               BSD Library Functions Manual               LIBINFO(3)
 
 <b>NAME</b>
      <b>libinfo.a</b> — library routines for key-value-notify service
